@@ -1,6 +1,7 @@
 .npm-cache/
 app/node_modules/
 app/dist/
+*.tsbuildinfo
 *.log
 .DS_Store
 Thumbs.db
