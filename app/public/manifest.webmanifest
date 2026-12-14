@@ -1,0 +1,31 @@
+{
+  "name": "Z50 II 拍景导师 — 尼康相机构图与参数教学",
+  "short_name": "Z50 II 导师",
+  "description": "手机实拍取景，智能分析构图、推荐焦段与曝光参数，并手把手指导你在尼康 Z50 II 上如何调节拨盘与按键。",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0B0D10",
+  "theme_color": "#0B0D10",
+  "lang": "zh-CN",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

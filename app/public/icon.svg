@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#0B0D10"/>
+  <rect x="24" y="24" width="464" height="464" rx="92" fill="none" stroke="#FFE100" stroke-width="10" stroke-opacity="0.35"/>
+  <!-- Camera silhouette -->
+  <rect x="78" y="162" width="356" height="232" rx="34" fill="#181D24" stroke="#303846" stroke-width="8"/>
+  <!-- EVF hump -->
+  <path d="M180 162 L202 114 C208 102 220 96 234 96 L278 96 C292 96 304 102 310 114 L332 162 Z" fill="#181D24" stroke="#303846" stroke-width="8"/>
+  <!-- Nikon yellow stripe on grip -->
+  <path d="M116 208 C128 242 128 296 114 342" stroke="#FFE100" stroke-width="14" stroke-linecap="round" fill="none"/>
+  <!-- Lens outer ring -->
+  <circle cx="268" cy="278" r="88" fill="#0E1116" stroke="#475569" stroke-width="10"/>
+  <!-- Lens inner gold ring -->
+  <circle cx="268" cy="278" r="66" fill="#111827" stroke="#FFE100" stroke-width="5"/>
+  <!-- Aperture blades glow -->
+  <circle cx="268" cy="278" r="42" fill="#090C10" stroke="#38BDF8" stroke-width="3" stroke-opacity="0.7"/>
+  <circle cx="250" cy="260" r="12" fill="#FFFFFF" fill-opacity="0.45"/>
+  <!-- Z50 II Badge -->
+  <rect x="336" y="182" width="76" height="30" rx="8" fill="#FFE100"/>
+  <text x="374" y="203" text-anchor="middle" font-family="system-ui, sans-serif" font-size="17" font-weight="900" fill="#0B0D10">Z50 II</text>
+</svg>

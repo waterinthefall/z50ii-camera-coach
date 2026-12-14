@@ -1,0 +1,31 @@
+{
+  "name": "z50ii-camera-coach",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "尼康 Z50 II 手机拍景教学相机 App — 构图分析、焦段框选、曝光参数与机身按键手把手指导",
+  "scripts": {
+    "dev": "vite --host",
+    "build": "tsc -b && vite build && node ../scripts/generate-sw.mjs",
+    "preview": "vite preview --host",
+    "test": "vitest run",
+    "lan": "node ../scripts/lan-server.mjs"
+  },
+  "dependencies": {
+    "lucide-react": "^0.475.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.0.9",
+    "@types/react": "^19.0.6",
+    "@types/react-dom": "^19.0.3",
+    "@vitejs/plugin-react": "^4.3.4",
+    "qrcode": "^1.5.4",
+    "selfsigned": "^2.4.1",
+    "tailwindcss": "^4.0.9",
+    "typescript": "^5.7.3",
+    "vite": "^6.2.0",
+    "vitest": "^3.0.7"
+  }
+}
